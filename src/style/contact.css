@@ -1,0 +1,128 @@
+:root {
+    --feu-green: #009900;
+    --feu-gold: #ffc20e;
+    --feu-gray: #818181;
+    --light-bg: #f9f9f9;
+    --text-dark: #333333;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background-color: var(--light-bg); color: var(--text-dark); line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+
+nav { background-color: var(--feu-green); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.logo { color: var(--feu-gold); font-size: 1.5rem; font-weight: bold; text-decoration: none; }
+.nav-links a { color: white; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: var(--feu-gold); }
+
+main { flex: 1; padding: 3rem 2rem; display: flex; justify-content: center; align-items: center; }
+
+.form-container {
+    background: white;
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+    border-top: 5px solid var(--feu-green);
+}
+
+.form-container h2 { color: var(--feu-green); margin-bottom: 0.5rem; }
+
+#dynamicGreeting {
+    color: var(--feu-gray);
+    font-style: italic;
+    margin-bottom: 2rem;
+    min-height: 24px;
+}
+
+.input-group { margin-bottom: 1.5rem; }
+.input-group label { display: block; margin-bottom: 0.5rem; font-weight: 500; }
+
+.input-group input, .input-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus, .input-group textarea:focus {
+    outline: none;
+    border-color: var(--feu-gold);
+    box-shadow: 0 0 0 2px rgba(255, 194, 14, 0.3);
+}
+
+.error-msg {
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+    display: none; 
+}
+
+button {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--feu-green);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover { background-color: #007700; }
+
+footer { background-color: var(--text-dark); color: white; text-align: center; padding: 1.5rem; margin-top: auto; border-top: 3px solid var(--feu-gold); }
+
+@media (max-width: 900px) {
+    nav {
+        flex-direction: column;
+        gap: 0.8rem;
+        text-align: center;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    .nav-links a {
+        margin-left: 0;
+    }
+
+    main {
+        padding: 2rem 1.25rem;
+    }
+
+    .form-container {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        padding: 0.9rem 1rem;
+    }
+
+    .logo {
+        font-size: 1.25rem;
+    }
+
+    .form-container {
+        padding: 1.25rem;
+        border-radius: 8px;
+    }
+
+    button {
+        font-size: 1rem;
+    }
+
+    footer {
+        padding: 1rem;
+    }
+}

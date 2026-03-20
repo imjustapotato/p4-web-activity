@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join Tams for Tomorrow. Contact us to volunteer for our SDG initiatives.">
+    <title>Tams for Tomorrow | Join Us</title>
+    <link rel="stylesheet" href="src/style/contact.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo" data-dynamic-greeting>Good Day</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="learn.html">Our Activities</a>
+            <a href="contact.html" class="active">Join Us</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="form-container">
+            <h2>Volunteer With Us</h2>
+            <p id="dynamicGreeting">Hello, there!</p>
+            
+            <form id="joinForm">
+                <div class="input-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Juan Dela Cruz">
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Student Email</label>
+                    <input type="email" id="email" placeholder="juan@fit.edu.ph">
+                    <div id="emailError" class="error-msg">Please enter a valid email format (e.g., name@domain.com)</div>
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Why do you want to join?</label>
+                    <textarea id="message" rows="4" placeholder="Because..."></textarea>
+                </div>
+
+                <button type="submit">Submit Application</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentYear"></span> <span data-dynamic-greeting>Good Day</span>. Kenneth Westhle A. Davila | Practical 4</p>
+    </footer>
+
+    <script src="src/scripts/greetings.js"></script>
+    <script src="src/scripts/validation.js"></script>
+</body>
+</html>
